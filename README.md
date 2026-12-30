@@ -1,5 +1,7 @@
 # ScanCart Extension
 
+<a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a>
+
 ScanCart is packaged here as a loadable Chrome Manifest V3 extension with no build step required.
 
 ## What Works In This Build
